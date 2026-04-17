@@ -1,0 +1,1086 @@
+﻿[ +186 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[   +4 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +69 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[ +114 ms] Skipping pub get: version match.
+[  +30 ms] Found plugin audio_session at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\audio_session-0.1.25\
+[   +7 ms] Found plugin audio_waveforms at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\audio_waveforms-1.3.0\
+[  +34 ms] Found plugin flutter_tts at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_tts-4.2.5\
+[   +3 ms] Found plugin flutter_voice_processor at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_voice_processor-1.1.2\
+[  +21 ms] Found plugin just_audio at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\just_audio-0.9.46\
+[   +4 ms] Found plugin just_audio_web at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\just_audio_web-0.4.16\
+[  +22 ms] Found plugin path_provider at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +3 ms] Found plugin path_provider_android at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.19\
+[   +2 ms] Found plugin path_provider_foundation at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.2\
+[   +2 ms] Found plugin path_provider_linux at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +4 ms] Found plugin path_provider_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +3 ms] Found plugin permission_handler at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-11.4.0\
+[   +2 ms] Found plugin permission_handler_android at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-12.1.0\
+[   +2 ms] Found plugin permission_handler_apple at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +2 ms] Found plugin permission_handler_html at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +5 ms] Found plugin permission_handler_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[   +6 ms] Found plugin porcupine_flutter at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\porcupine_flutter-3.0.6\
+[   +8 ms] Found plugin shared_preferences at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.3\
+[   +2 ms] Found plugin shared_preferences_android at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.13\
+[   +1 ms] Found plugin shared_preferences_foundation at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.4\
+[   +1 ms] Found plugin shared_preferences_linux at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +3 ms] Found plugin shared_preferences_web at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +1 ms] Found plugin shared_preferences_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +4 ms] Found plugin speech_to_text at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text-7.3.0\
+[   +3 ms] Found plugin speech_to_text_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text_windows-1.0.0+beta.8\
+[  +88 ms] Found plugin audio_session at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\audio_session-0.1.25\
+[   +1 ms] Found plugin audio_waveforms at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\audio_waveforms-1.3.0\
+[  +20 ms] Found plugin flutter_tts at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_tts-4.2.5\
+[   +1 ms] Found plugin flutter_voice_processor at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_voice_processor-1.1.2\
+[   +7 ms] Found plugin just_audio at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\just_audio-0.9.46\
+[   +2 ms] Found plugin just_audio_web at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\just_audio_web-0.4.16\
+[  +12 ms] Found plugin path_provider at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_android at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.19\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.2\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +2 ms] Found plugin permission_handler at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-11.4.0\
+[   +1 ms] Found plugin permission_handler_android at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-12.1.0\
+[   +1 ms] Found plugin permission_handler_apple at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +1 ms] Found plugin permission_handler_html at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +2 ms] Found plugin permission_handler_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[   +3 ms] Found plugin porcupine_flutter at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\porcupine_flutter-3.0.6\
+[   +4 ms] Found plugin shared_preferences at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.3\
+[   +1 ms] Found plugin shared_preferences_android at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.13\
+[   +1 ms] Found plugin shared_preferences_foundation at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.4\
+[   +1 ms] Found plugin shared_preferences_linux at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +2 ms] Found plugin shared_preferences_web at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +1 ms] Found plugin shared_preferences_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +3 ms] Found plugin speech_to_text at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text-7.3.0\
+[   +2 ms] Found plugin speech_to_text_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text_windows-1.0.0+beta.8\
+[  +27 ms] Generating D:\Projects\FlutterApps\tina_jarvis\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+D:\Projects\flutter\bin\flutter.bat : [  +95 ms] Support for Android x86 targets will be removed in the next stable 
+release after 3.27. See https://github.com/flutter/flutter/issues/157543 for details.
+At D:\Projects\FlutterApps\tina_jarvis\build_fixed.ps1:37 char:16
++ ... ildResult = D:\Projects\flutter\bin\flutter.bat build apk --debug --v ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([  +95 ms] Supp...43 for details.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[   +5 ms] Android Studio version could not be detected, skipping Gradle-Java version compatibility check.
+[   +8 ms] CMake project not found, skipping support Android 15 16k page size migration.
+[   +7 ms] Using gradle from D:\Projects\FlutterApps\tina_jarvis\android\gradlew.bat.
+[   +1 ms] Running Gradle task 'assembleDebug'...
+[   +4 ms] executing: [D:\Projects\FlutterApps\tina_jarvis\android/] D:\Projects\FlutterApps\tina_jarvis\android\gradlew.bat --full-stacktrace --info -Pverbose=true -Ptarget-platform=android-arm,android-arm64,android-x86,android-x64 -Ptarget=lib\main.dart -Pbase-application-name=android.app.Application -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false assembleDebug
+[ +648 ms] Initialized native services in: C:\Users\ADMIN\.gradle\native
+[        ] Initialized jansi services in: C:\Users\ADMIN\.gradle\native
+[ +121 ms] Welcome to Gradle 8.3!
+[        ] Here are the highlights of this release:
+[        ]  - Faster Java compilation
+[        ]  - Reduced memory usage
+[        ]  - Support for running on Java 20
+[        ] For more details see https://docs.gradle.org/8.3/release-notes.html
+[        ] Received JVM installation metadata from 'D:\Android\android-studio\jbr': {JAVA_HOME=D:\Android\android-studio\jbr, JAVA_VERSION=21.0.5, JAVA_VENDOR=JetBrains s.r.o., RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.5+-13047016-b750.29, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.5+-13047016-b750.29, VM_VENDOR=JetBrains s.r.o., OS_ARCH=amd64}
+[ +187 ms] The client will now receive all logging from the daemon (pid: 13440). The daemon log file: C:\Users\ADMIN\.gradle\daemon\8.3\daemon-13440.out.log
+[        ] Starting 3rd build in daemon [uptime: 2 hrs 14 mins 15.949 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 4 GiB, non-heap usage: 10% of 2 GiB]
+[   +1 ms] Using 4 worker leases.
+[   +1 ms] Now considering [D:\Projects\FlutterApps\tina_jarvis\android, D:\Projects\flutter\packages\flutter_tools\gradle] as hierarchies to watch
+[   +1 ms] Watching the file system is configured to be enabled if available
+[   +4 ms] File system watching is active
+[  +99 ms] Starting Build
+[        ] Now considering [D:\Projects\flutter\packages\flutter_tools\gradle, D:\Projects\FlutterApps\tina_jarvis\android] as hierarchies to watch
+[   +4 ms] > Configure project :gradle
+[        ] Evaluating project ':gradle' using build file 'D:\Projects\flutter\packages\flutter_tools\gradle\build.gradle.kts'.
+[        ] The configuration :gradle:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :gradle:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :gradle:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :gradle:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Caching disabled for Kotlin DSL accessors for project ':gradle' because:
+[        ]   Build cache is disabled
+[        ] Skipping Kotlin DSL accessors for project ':gradle' as it is up-to-date.
+[        ] The configuration detachedConfiguration1 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration detachedConfiguration1 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[   +1 ms] The configuration detachedConfiguration1 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration detachedConfiguration1 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration detachedConfiguration2 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration detachedConfiguration2 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[   +1 ms] The configuration detachedConfiguration2 is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration detachedConfiguration2 is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :gradle:mainSourceElements is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[  +81 ms] Resolve mutations for :gradle:compileJava (Thread[#234,Execution worker,5,main]) started.
+[   +1 ms] :gradle:compileJava (Thread[#233,included builds,5,main]) started.
+[   +5 ms] > Task :gradle:compileJava NO-SOURCE
+[        ] Skipping task ':gradle:compileJava' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:compileGroovy (Thread[#234,Execution worker,5,main]) started.
+[        ] :gradle:compileGroovy (Thread[#234,Execution worker,5,main]) started.
+[        ] > Task :gradle:compileGroovy UP-TO-DATE
+[        ] Caching disabled for task ':gradle:compileGroovy' because:
+[        ]   Build cache is disabled
+[   +2 ms] Skipping task ':gradle:compileGroovy' as it is up-to-date.
+[   +1 ms] Resolve mutations for :gradle:pluginDescriptors (Thread[#234,Execution worker,5,main]) started.
+[        ] :gradle:pluginDescriptors (Thread[#234,Execution worker,5,main]) started.
+[        ] > Task :gradle:pluginDescriptors UP-TO-DATE
+[        ] Caching disabled for task ':gradle:pluginDescriptors' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':gradle:pluginDescriptors' as it is up-to-date.
+[   +8 ms] Resolve mutations for :gradle:processResources (Thread[#234,Execution worker,5,main]) started.
+[        ] :gradle:processResources (Thread[#234,Execution worker,5,main]) started.
+[   +1 ms] > Task :gradle:processResources UP-TO-DATE
+[   +1 ms] Caching disabled for task ':gradle:processResources' because:
+[   +1 ms]   Build cache is disabled
+[   +2 ms] Skipping task ':gradle:processResources' as it is up-to-date.
+[        ] Resolve mutations for :gradle:classes (Thread[#234,Execution worker,5,main]) started.
+[        ] :gradle:classes (Thread[#234,Execution worker,5,main]) started.
+[   +8 ms] > Task :gradle:classes UP-TO-DATE
+[        ] Skipping task ':gradle:classes' as it has no actions.
+[        ] Resolve mutations for :gradle:jar (Thread[#233,included builds,5,main]) started.
+[   +2 ms] :gradle:jar (Thread[#233,included builds,5,main]) started.
+[   +1 ms] > Task :gradle:jar UP-TO-DATE
+[        ] Caching disabled for task ':gradle:jar' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':gradle:jar' as it is up-to-date.
+[        ] The configuration classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[  +47 ms] Settings evaluated using settings file 'D:\Projects\FlutterApps\tina_jarvis\android\settings.gradle'.
+[        ] Projects loaded. Root project using build file 'D:\Projects\FlutterApps\tina_jarvis\android\build.gradle'.
+[        ] Included projects: [root project 'android', project ':app', project ':audio_session', project ':audio_waveforms', project ':flutter_tts', project ':flutter_voice_processor', project ':just_audio', project ':path_provider_android', project ':permission_handler_android', project ':porcupine_flutter', project ':shared_preferences_android', project ':speech_to_text']
+[ +311 ms] > Configure project :app
+[        ] Evaluating project ':app' using build file 'D:\Projects\FlutterApps\tina_jarvis\android\app\build.gradle'.
+[        ] Using default execution profile
+[        ] Using Kotlin Gradle Plugin gradle76 variant
+[        ] The configuration classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Parsed shrinker version: 8.1.56
+[        ] > Configure project :
+[        ] Evaluating root project 'android' using build file 'D:\Projects\FlutterApps\tina_jarvis\android\build.gradle'.
+[        ] > Configure project :audio_session
+[        ] Evaluating project ':audio_session' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\audio_session-0.1.25\android\build.gradle'.
+[        ] The configuration :audio_session:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_session:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :audio_session:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_session:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Using default execution profile
+[  +90 ms] > Configure project :audio_waveforms
+[        ] Evaluating project ':audio_waveforms' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\audio_waveforms-1.3.0\android\build.gradle'.
+[        ] The configuration :audio_waveforms:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_waveforms:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :audio_waveforms:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_waveforms:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Using default execution profile
+[        ] Using Kotlin Gradle Plugin gradle76 variant
+[ +202 ms] > Configure project :flutter_tts
+[        ] Evaluating project ':flutter_tts' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_tts-4.2.5\android\build.gradle'.
+[        ] The configuration :flutter_tts:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_tts:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_tts:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[   +1 ms] The configuration :flutter_tts:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Using default execution profile
+[   +1 ms] Using Kotlin Gradle Plugin gradle76 variant
+[        ] Warning: The plugin flutter_tts requires Android SDK version 36 or higher.
+[   +1 ms] For more information about build configuration, see https://flutter.dev/to/review-gradle-config.
+[        ] > Configure project :flutter_voice_processor
+[        ] Evaluating project ':flutter_voice_processor' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_voice_processor-1.1.2\android\build.gradle'.
+[        ] The configuration :flutter_voice_processor:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_voice_processor:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[   +1 ms] The configuration :flutter_voice_processor:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_voice_processor:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[  +11 ms] Using default execution profile
+[  +72 ms] > Configure project :just_audio
+[   +1 ms] Evaluating project ':just_audio' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\just_audio-0.9.46\android\build.gradle'.
+[        ] The configuration :just_audio:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :just_audio:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :just_audio:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :just_audio:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Using default execution profile
+[ +105 ms] > Configure project :path_provider_android
+[        ] Evaluating project ':path_provider_android' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.19\android\build.gradle'.
+[        ] The configuration :path_provider_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :path_provider_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :path_provider_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :path_provider_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Using default execution profile
+[        ] > Configure project :permission_handler_android
+[        ] Evaluating project ':permission_handler_android' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-12.1.0\android\build.gradle'.
+[        ] The configuration :permission_handler_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :permission_handler_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :permission_handler_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :permission_handler_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Using default execution profile
+[        ] > Configure project :porcupine_flutter
+[        ] Evaluating project ':porcupine_flutter' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\porcupine_flutter-3.0.6\android\build.gradle'.
+[        ] The configuration :porcupine_flutter:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :porcupine_flutter:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :porcupine_flutter:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :porcupine_flutter:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Using default execution profile
+[  +90 ms] > Configure project :shared_preferences_android
+[        ] Evaluating project ':shared_preferences_android' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.13\android\build.gradle'.
+[        ] The configuration :shared_preferences_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[   +1 ms] The configuration :shared_preferences_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :shared_preferences_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :shared_preferences_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Using default execution profile
+[        ] Using Kotlin Gradle Plugin gradle76 variant
+[  +90 ms] > Configure project :speech_to_text
+[        ] Evaluating project ':speech_to_text' using build file 'C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text-7.3.0\android\build.gradle'.
+[        ] Using default execution profile
+[        ] Using Kotlin Gradle Plugin gradle76 variant
+[        ] Your project is configured to compile against Android SDK 35, but the following plugin(s) require to be 
+compiled against a higher Android SDK version:
+[        ] - flutter_tts compiles against Android SDK 36
+[        ] Fix this issue by compiling against the highest Android SDK version (they are backward compatible).
+[        ] Add the following to D:\Projects\FlutterApps\tina_jarvis\android\app\build.gradle:
+[        ]     android {
+[        ]         compileSdk = 36
+[        ]         ...
+[        ]     }
+[        ] All projects evaluated.
+[        ] The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[   +1 ms] The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[   +3 ms] The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[   +1 ms] The configuration :classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :app:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :app:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :audio_session:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_session:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :audio_session:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_session:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :audio_session:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_session:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :audio_session:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[   +3 ms] The configuration :audio_session:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[   +6 ms] The configuration :audio_session:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_session:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :audio_waveforms:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_waveforms:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[   +1 ms] The configuration :audio_waveforms:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_waveforms:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[   +1 ms] The configuration :audio_waveforms:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_waveforms:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :audio_waveforms:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_waveforms:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :audio_waveforms:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :audio_waveforms:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_tts:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_tts:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[  +73 ms] The configuration :flutter_tts:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_tts:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_tts:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[   +1 ms] The configuration :flutter_tts:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_tts:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_tts:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_tts:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_tts:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_voice_processor:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_voice_processor:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_voice_processor:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_voice_processor:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_voice_processor:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_voice_processor:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_voice_processor:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_voice_processor:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :flutter_voice_processor:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :flutter_voice_processor:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :just_audio:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :just_audio:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :just_audio:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :just_audio:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :just_audio:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :just_audio:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :just_audio:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :just_audio:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :just_audio:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :just_audio:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :path_provider_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :path_provider_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :path_provider_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :path_provider_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :path_provider_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :path_provider_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :path_provider_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :path_provider_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :path_provider_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :path_provider_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :permission_handler_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :permission_handler_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :permission_handler_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :permission_handler_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :permission_handler_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :permission_handler_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :permission_handler_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :permission_handler_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :permission_handler_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :permission_handler_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :porcupine_flutter:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :porcupine_flutter:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :porcupine_flutter:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :porcupine_flutter:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :porcupine_flutter:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :porcupine_flutter:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :porcupine_flutter:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :porcupine_flutter:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :porcupine_flutter:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :porcupine_flutter:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :shared_preferences_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :shared_preferences_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :shared_preferences_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :shared_preferences_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :shared_preferences_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :shared_preferences_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :shared_preferences_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :shared_preferences_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :shared_preferences_android:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :shared_preferences_android:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :speech_to_text:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[  +78 ms] The configuration :speech_to_text:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :speech_to_text:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :speech_to_text:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :speech_to_text:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :speech_to_text:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :speech_to_text:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :speech_to_text:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :speech_to_text:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :speech_to_text:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] The configuration :speech_to_text:classpath is both resolvable and consumable. This is considered a legacy configuration and it will eventually only be possible to be one of these.
+[        ] The configuration :speech_to_text:classpath is both consumable and declarable. This combination is incorrect, only one of these flags should be set.
+[        ] Task name matched 'assembleDebug'
+[        ] Selected primary task 'assembleDebug' from project :
+[        ] WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 35
+[        ] This Android Gradle plugin (8.1.0) was tested up to compileSdk = 33 (and compileSdkPreview = "UpsideDownCakePrivacySandbox").
+[        ] You are strongly encouraged to update your project to use a newer
+[        ] Android Gradle plugin that has been tested with compileSdk = 35.
+[        ] If you are already using the latest version of the Android Gradle plugin,
+[        ] you may need to wait until a newer version with support for compileSdk = 35 is available.
+[        ] To suppress this warning, add/update
+[        ]     android.suppressUnsupportedCompileSdk=35
+[        ] to this project's gradle.properties.
+[ +106 ms] WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 34
+[        ] This Android Gradle plugin (8.1.0) was tested up to compileSdk = 33 (and compileSdkPreview = "UpsideDownCakePrivacySandbox").
+[        ] You are strongly encouraged to update your project to use a newer
+[        ] Android Gradle plugin that has been tested with compileSdk = 34.
+[        ] If you are already using the latest version of the Android Gradle plugin,
+[        ] you may need to wait until a newer version with support for compileSdk = 34 is available.
+[        ] To suppress this warning, add/update
+[        ]     android.suppressUnsupportedCompileSdk=34
+[        ] to this project's gradle.properties.
+[        ] WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+[        ] This Android Gradle plugin (8.1.0) was tested up to compileSdk = 33 (and compileSdkPreview = "UpsideDownCakePrivacySandbox").
+[        ] You are strongly encouraged to update your project to use a newer
+[        ] Android Gradle plugin that has been tested with compileSdk = 36.
+[        ] If you are already using the latest version of the Android Gradle plugin,
+[        ] you may need to wait until a newer version with support for compileSdk = 36 is available.
+[        ] To suppress this warning, add/update
+[        ]     android.suppressUnsupportedCompileSdk=36
+[        ] to this project's gradle.properties.
+[  +93 ms] Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:compileFlutterBuildDebug', task ':app:packJniLibsflutterBuildDebug', task ':audio_session:preBuild', task ':audio_session:preDebugBuild', task ':audio_session:writeDebugAarMetadata', task ':audio_waveforms:preBuild', task ':audio_waveforms:preDebugBuild', task ':audio_waveforms:writeDebugAarMetadata', task ':flutter_tts:preBuild', task ':flutter_tts:preDebugBuild', task ':flutter_tts:writeDebugAarMetadata', task ':flutter_voice_processor:preBuild', task ':flutter_voice_processor:preDebugBuild', task ':flutter_voice_processor:writeDebugAarMetadata', task ':just_audio:preBuild', task ':just_audio:preDebugBuild', task ':just_audio:writeDebugAarMetadata', task ':path_provider_android:preBuild', task ':path_provider_android:preDebugBuild', task ':path_provider_android:writeDebugAarMetadata', task ':permission_handler_android:preBuild', task ':permission_handler_android:preDebugBuild', task ':permission_handler_android:writeDebugAarMetadata', task ':porcupine_flutter:preBuild', task ':porcupine_flutter:preDebugBuild', task ':porcupine_flutter:writeDebugAarMetadata', task ':shared_preferences_android:preBuild', task ':shared_preferences_android:preDebugBuild', task ':shared_preferences_android:writeDebugAarMetadata', task ':speech_to_text:preBuild', task ':speech_to_text:preDebugBuild', task ':speech_to_text:writeDebugAarMetadata', task ':app:checkDebugAarMetadata', task ':app:cleanMergeDebugAssets', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':audio_session:mergeDebugShaders', task ':audio_session:compileDebugShaders', task ':audio_session:generateDebugAssets', task ':audio_session:packageDebugAssets', task ':audio_waveforms:mergeDebugShaders', task ':audio_waveforms:compileDebugShaders', task ':audio_waveforms:generateDebugAssets', task ':audio_waveforms:packageDebugAssets', task ':flutter_tts:mergeDebugShaders', task ':flutter_tts:compileDebugShaders', task ':flutter_tts:generateDebugAssets', task ':flutter_tts:packageDebugAssets', task ':flutter_voice_processor:mergeDebugShaders', task ':flutter_voice_processor:compileDebugShaders', task ':flutter_voice_processor:generateDebugAssets', task ':flutter_voice_processor:packageDebugAssets', task ':just_audio:mergeDebugShaders', task ':just_audio:compileDebugShaders', task ':just_audio:generateDebugAssets', task ':just_audio:packageDebugAssets', task ':path_provider_android:mergeDebugShaders', task ':path_provider_android:compileDebugShaders', task ':path_provider_android:generateDebugAssets', task ':path_provider_android:packageDebugAssets', task ':permission_handler_android:mergeDebugShaders', task ':permission_handler_android:compileDebugShaders', task ':permission_handler_android:generateDebugAssets', task ':permission_handler_android:packageDebugAssets', task ':porcupine_flutter:mergeDebugShaders', task ':porcupine_flutter:compileDebugShaders', task ':porcupine_flutter:generateDebugAssets', task ':porcupine_flutter:packageDebugAssets', task ':shared_preferences_android:mergeDebugShaders', task ':shared_preferences_android:compileDebugShaders', task ':shared_preferences_android:generateDebugAssets', task ':shared_preferences_android:packageDebugAssets', task ':speech_to_text:mergeDebugShaders', task ':speech_to_text:compileDebugShaders', task ':speech_to_text:generateDebugAssets', task ':speech_to_text:packageDebugAssets', task ':app:mergeDebugAssets', task ':app:copyFlutterAssetsDebug', task ':app:generateDebugResValues', task ':audio_session:generateDebugResValues', task ':audio_session:generateDebugResources', task ':audio_session:packageDebugResources', task ':audio_waveforms:generateDebugResValues', task ':audio_waveforms:generateDebugResources', task ':audio_waveforms:packageDebugResources', task ':flutter_tts:generateDebugResValues', task ':flutter_tts:generateDebugResources', task ':flutter_tts:packageDebugResources', task ':flutter_voice_processor:generateDebugResValues', task ':flutter_voice_processor:generateDebugResources', task ':flutter_voice_processor:packageDebugResources', task ':just_audio:generateDebugResValues', task ':just_audio:generateDebugResources', task ':just_audio:packageDebugResources', task ':path_provider_android:generateDebugResValues', task ':path_provider_android:generateDebugResources', task ':path_provider_android:packageDebugResources', task ':permission_handler_android:generateDebugResValues', task ':permission_handler_android:generateDebugResources', task ':permission_handler_android:packageDebugResources', task ':porcupine_flutter:generateDebugResValues', task ':porcupine_flutter:generateDebugResources', task ':porcupine_flutter:packageDebugResources', task ':shared_preferences_android:generateDebugResValues', task ':shared_preferences_android:generateDebugResources', task ':shared_preferences_android:packageDebugResources', task ':speech_to_text:generateDebugResValues', task ':speech_to_text:generateDebugResources', task ':speech_to_text:packageDebugResources', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':audio_session:extractDeepLinksDebug', task ':audio_session:processDebugManifest', task ':audio_waveforms:extractDeepLinksDebug', task ':audio_waveforms:processDebugManifest', task ':flutter_tts:extractDeepLinksDebug', task ':flutter_tts:processDebugManifest', task ':flutter_voice_processor:extractDeepLinksDebug', task ':flutter_voice_processor:processDebugManifest', task ':just_audio:extractDeepLinksDebug', task ':just_audio:processDebugManifest', task ':path_provider_android:extractDeepLinksDebug', task ':path_provider_android:processDebugManifest', task ':permission_handler_android:extractDeepLinksDebug', task ':permission_handler_android:processDebugManifest', task ':porcupine_flutter:extractDeepLinksDebug', task ':porcupine_flutter:processDebugManifest', task ':shared_preferences_android:extractDeepLinksDebug', task ':shared_preferences_android:processDebugManifest', task ':speech_to_text:extractDeepLinksDebug', task ':speech_to_text:processDebugManifest', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':audio_session:compileDebugLibraryResources', task ':audio_session:parseDebugLocalResources', task ':audio_session:generateDebugRFile', task ':audio_waveforms:compileDebugLibraryResources', task ':audio_waveforms:parseDebugLocalResources', task ':audio_waveforms:generateDebugRFile', task ':flutter_tts:compileDebugLibraryResources', task ':flutter_tts:parseDebugLocalResources', task ':flutter_tts:generateDebugRFile', task ':flutter_voice_processor:compileDebugLibraryResources', task ':flutter_voice_processor:parseDebugLocalResources', task ':flutter_voice_processor:generateDebugRFile', task ':just_audio:compileDebugLibraryResources', task ':just_audio:parseDebugLocalResources', task ':just_audio:generateDebugRFile', task ':path_provider_android:compileDebugLibraryResources', task ':path_provider_android:parseDebugLocalResources', task ':path_provider_android:generateDebugRFile', task ':permission_handler_android:compileDebugLibraryResources', task ':permission_handler_android:parseDebugLocalResources', task ':permission_handler_android:generateDebugRFile', task ':porcupine_flutter:compileDebugLibraryResources', task ':porcupine_flutter:parseDebugLocalResources', task ':porcupine_flutter:generateDebugRFile', task ':shared_preferences_android:compileDebugLibraryResources', task ':shared_preferences_android:parseDebugLocalResources', task ':shared_preferences_android:generateDebugRFile', task ':speech_to_text:compileDebugLibraryResources', task ':speech_to_text:parseDebugLocalResources', task ':speech_to_text:generateDebugRFile', task ':app:processDebugResources', task ':audio_session:javaPreCompileDebug', task ':audio_session:compileDebugJavaWithJavac', task ':audio_session:bundleLibCompileToJarDebug', task ':audio_waveforms:compileDebugKotlin', task ':audio_waveforms:javaPreCompileDebug', task ':audio_waveforms:compileDebugJavaWithJavac', task ':audio_waveforms:bundleLibCompileToJarDebug', task ':flutter_tts:compileDebugKotlin', task ':flutter_tts:javaPreCompileDebug', task ':flutter_tts:compileDebugJavaWithJavac', task ':flutter_tts:bundleLibCompileToJarDebug', task ':flutter_voice_processor:generateDebugBuildConfig', task ':flutter_voice_processor:javaPreCompileDebug', task ':flutter_voice_processor:compileDebugJavaWithJavac', task ':flutter_voice_processor:bundleLibCompileToJarDebug', task ':just_audio:javaPreCompileDebug', task ':just_audio:compileDebugJavaWithJavac', task ':just_audio:bundleLibCompileToJarDebug', task ':path_provider_android:javaPreCompileDebug', task ':path_provider_android:compileDebugJavaWithJavac', task ':path_provider_android:bundleLibCompileToJarDebug', task ':permission_handler_android:javaPreCompileDebug', task ':permission_handler_android:compileDebugJavaWithJavac', task ':permission_handler_android:bundleLibCompileToJarDebug', task ':porcupine_flutter:generateDebugBuildConfig', task ':porcupine_flutter:javaPreCompileDebug', task ':porcupine_flutter:compileDebugJavaWithJavac', task ':porcupine_flutter:bundleLibCompileToJarDebug', task ':shared_preferences_android:compileDebugKotlin', task ':shared_preferences_android:javaPreCompileDebug', task ':shared_preferences_android:compileDebugJavaWithJavac', task ':shared_preferences_android:bundleLibCompileToJarDebug', task ':speech_to_text:compileDebugKotlin', task ':speech_to_text:javaPreCompileDebug', task ':speech_to_text:compileDebugJavaWithJavac', task ':speech_to_text:bundleLibCompileToJarDebug', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:compressDebugAssets', task ':app:processDebugJavaRes', task ':audio_session:processDebugJavaRes', task ':audio_waveforms:processDebugJavaRes', task ':flutter_tts:processDebugJavaRes', task ':flutter_voice_processor:processDebugJavaRes', task ':just_audio:processDebugJavaRes', task ':path_provider_android:processDebugJavaRes', task ':permission_handler_android:processDebugJavaRes', task ':porcupine_flutter:processDebugJavaRes', task ':shared_preferences_android:processDebugJavaRes', task ':speech_to_text:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:desugarDebugFileDependencies', task ':app:mergeExtDexDebug', task ':just_audio:bundleLibRuntimeToJarDebug', task ':audio_session:bundleLibRuntimeToJarDebug', task ':audio_waveforms:bundleLibRuntimeToJarDebug', task ':flutter_tts:bundleLibRuntimeToJarDebug', task ':porcupine_flutter:bundleLibRuntimeToJarDebug', task ':flutter_voice_processor:bundleLibRuntimeToJarDebug', task ':path_provider_android:bundleLibRuntimeToJarDebug', task ':permission_handler_android:bundleLibRuntimeToJarDebug', task ':shared_preferences_android:bundleLibRuntimeToJarDebug', task ':speech_to_text:bundleLibRuntimeToJarDebug', task ':app:mergeLibDexDebug', task ':app:dexBuilderDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':audio_session:mergeDebugJniLibFolders', task ':audio_session:mergeDebugNativeLibs', task ':audio_session:copyDebugJniLibsProjectOnly', task ':audio_waveforms:mergeDebugJniLibFolders', task ':audio_waveforms:mergeDebugNativeLibs', task ':audio_waveforms:copyDebugJniLibsProjectOnly', task ':flutter_tts:mergeDebugJniLibFolders', task ':flutter_tts:mergeDebugNativeLibs', task ':flutter_tts:copyDebugJniLibsProjectOnly', task ':flutter_voice_processor:mergeDebugJniLibFolders', task ':flutter_voice_processor:mergeDebugNativeLibs', task ':flutter_voice_processor:copyDebugJniLibsProjectOnly', task ':just_audio:mergeDebugJniLibFolders', task ':just_audio:mergeDebugNativeLibs', task ':just_audio:copyDebugJniLibsProjectOnly', task ':path_provider_android:mergeDebugJniLibFolders', task ':path_provider_android:mergeDebugNativeLibs', task ':path_provider_android:copyDebugJniLibsProjectOnly', task ':permission_handler_android:mergeDebugJniLibFolders', task ':permission_handler_android:mergeDebugNativeLibs', task ':permission_handler_android:copyDebugJniLibsProjectOnly', task ':porcupine_flutter:mergeDebugJniLibFolders', task ':porcupine_flutter:mergeDebugNativeLibs', task ':porcupine_flutter:copyDebugJniLibsProjectOnly', task ':shared_preferences_android:mergeDebugJniLibFolders', task ':shared_preferences_android:mergeDebugNativeLibs', task ':shared_preferences_android:copyDebugJniLibsProjectOnly', task ':speech_to_text:mergeDebugJniLibFolders', task ':speech_to_text:mergeDebugNativeLibs', task ':speech_to_text:copyDebugJniLibsProjectOnly', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug', task ':audio_session:stripDebugDebugSymbols', task ':audio_session:copyDebugJniLibsProjectAndLocalJars', task ':audio_session:extractDebugAnnotations', task ':audio_session:extractDeepLinksForAarDebug', task ':audio_session:mergeDebugGeneratedProguardFiles', task ':audio_session:mergeDebugConsumerProguardFiles', task ':audio_session:prepareDebugArtProfile', task ':audio_session:prepareLintJarForPublish', task ':audio_session:mergeDebugJavaResource', task ':audio_session:syncDebugLibJars', task ':audio_session:bundleDebugAar', task ':audio_session:assembleDebug', task ':audio_waveforms:stripDebugDebugSymbols', task ':audio_waveforms:copyDebugJniLibsProjectAndLocalJars', task ':audio_waveforms:extractDebugAnnotations', task ':audio_waveforms:extractDeepLinksForAarDebug', task ':audio_waveforms:mergeDebugGeneratedProguardFiles', task ':audio_waveforms:mergeDebugConsumerProguardFiles', task ':audio_waveforms:prepareDebugArtProfile', task ':audio_waveforms:prepareLintJarForPublish', task ':audio_waveforms:mergeDebugJavaResource', task ':audio_waveforms:syncDebugLibJars', task ':audio_waveforms:bundleDebugAar', task ':audio_waveforms:assembleDebug', task ':flutter_tts:stripDebugDebugSymbols', task ':flutter_tts:copyDebugJniLibsProjectAndLocalJars', task ':flutter_tts:extractDebugAnnotations', task ':flutter_tts:extractDeepLinksForAarDebug', task ':flutter_tts:mergeDebugGeneratedProguardFiles', task ':flutter_tts:mergeDebugConsumerProguardFiles', task ':flutter_tts:prepareDebugArtProfile', task ':flutter_tts:prepareLintJarForPublish', task ':flutter_tts:mergeDebugJavaResource', task ':flutter_tts:syncDebugLibJars', task ':flutter_tts:bundleDebugAar', task ':flutter_tts:assembleDebug', task ':flutter_voice_processor:stripDebugDebugSymbols', task ':flutter_voice_processor:copyDebugJniLibsProjectAndLocalJars', task ':flutter_voice_processor:extractDebugAnnotations', task ':flutter_voice_processor:extractDeepLinksForAarDebug', task ':flutter_voice_processor:mergeDebugGeneratedProguardFiles', task ':flutter_voice_processor:mergeDebugConsumerProguardFiles', task ':flutter_voice_processor:prepareDebugArtProfile', task ':flutter_voice_processor:prepareLintJarForPublish', task ':flutter_voice_processor:mergeDebugJavaResource', task ':flutter_voice_processor:syncDebugLibJars', task ':flutter_voice_processor:bundleDebugAar', task ':flutter_voice_processor:assembleDebug', task ':just_audio:stripDebugDebugSymbols', task ':just_audio:copyDebugJniLibsProjectAndLocalJars', task ':just_audio:extractDebugAnnotations', task ':just_audio:extractDeepLinksForAarDebug', task ':just_audio:mergeDebugGeneratedProguardFiles', task ':just_audio:mergeDebugConsumerProguardFiles', task ':just_audio:prepareDebugArtProfile', task ':just_audio:prepareLintJarForPublish', task ':just_audio:mergeDebugJavaResource', task ':just_audio:syncDebugLibJars', task ':just_audio:bundleDebugAar', task ':just_audio:assembleDebug', task ':path_provider_android:stripDebugDebugSymbols', task ':path_provider_android:copyDebugJniLibsProjectAndLocalJars', task ':path_provider_android:extractDebugAnnotations', task ':path_provider_android:extractDeepLinksForAarDebug', task ':path_provider_android:mergeDebugGeneratedProguardFiles', task ':path_provider_android:mergeDebugConsumerProguardFiles', task ':path_provider_android:prepareDebugArtProfile', task ':path_provider_android:prepareLintJarForPublish', task ':path_provider_android:mergeDebugJavaResource', task ':path_provider_android:syncDebugLibJars', task ':path_provider_android:bundleDebugAar', task ':path_provider_android:assembleDebug', task ':permission_handler_android:stripDebugDebugSymbols', task ':permission_handler_android:copyDebugJniLibsProjectAndLocalJars', task ':permission_handler_android:extractDebugAnnotations', task ':permission_handler_android:extractDeepLinksForAarDebug', task ':permission_handler_android:mergeDebugGeneratedProguardFiles', task ':permission_handler_android:mergeDebugConsumerProguardFiles', task ':permission_handler_android:prepareDebugArtProfile', task ':permission_handler_android:prepareLintJarForPublish', task ':permission_handler_android:mergeDebugJavaResource', task ':permission_handler_android:syncDebugLibJars', task ':permission_handler_android:bundleDebugAar', task ':permission_handler_android:assembleDebug', task ':porcupine_flutter:stripDebugDebugSymbols', task ':porcupine_flutter:copyDebugJniLibsProjectAndLocalJars', task ':porcupine_flutter:extractDebugAnnotations', task ':porcupine_flutter:extractDeepLinksForAarDebug', task ':porcupine_flutter:mergeDebugGeneratedProguardFiles', task ':porcupine_flutter:mergeDebugConsumerProguardFiles', task ':porcupine_flutter:prepareDebugArtProfile', task ':porcupine_flutter:prepareLintJarForPublish', task ':porcupine_flutter:mergeDebugJavaResource', task ':porcupine_flutter:syncDebugLibJars', task ':porcupine_flutter:bundleDebugAar', task ':porcupine_flutter:assembleDebug', task ':shared_preferences_android:stripDebugDebugSymbols', task ':shared_preferences_android:copyDebugJniLibsProjectAndLocalJars', task ':shared_preferences_android:extractDebugAnnotations', task ':shared_preferences_android:extractDeepLinksForAarDebug', task ':shared_preferences_android:mergeDebugGeneratedProguardFiles', task ':shared_preferences_android:mergeDebugConsumerProguardFiles', task ':shared_preferences_android:prepareDebugArtProfile', task ':shared_preferences_android:prepareLintJarForPublish', task ':shared_preferences_android:mergeDebugJavaResource', task ':shared_preferences_android:syncDebugLibJars', task ':shared_preferences_android:bundleDebugAar', task ':shared_preferences_android:assembleDebug', task ':speech_to_text:stripDebugDebugSymbols', task ':speech_to_text:copyDebugJniLibsProjectAndLocalJars', task ':speech_to_text:extractDebugAnnotations', task ':speech_to_text:extractDeepLinksForAarDebug', task ':speech_to_text:mergeDebugGeneratedProguardFiles', task ':speech_to_text:mergeDebugConsumerProguardFiles', task ':speech_to_text:prepareDebugArtProfile', task ':speech_to_text:prepareLintJarForPublish', task ':speech_to_text:mergeDebugJavaResource', task ':speech_to_text:syncDebugLibJars', task ':speech_to_text:bundleDebugAar', task ':speech_to_text:assembleDebug']
+[   +1 ms] Tasks that were excluded: []
+[        ] work action Parameters of DexingWithClasspathTransform (Thread[#233,included builds,5,main]) started.
+[        ] Resolve mutations for :app:preBuild (Thread[#234,Execution worker,5,main]) started.
+[        ] :app:preBuild (Thread[#234,Execution worker,5,main]) started.
+[        ] > Task :app:preBuild UP-TO-DATE
+[        ] Skipping task ':app:preBuild' as it has no actions.
+[        ] Resolve mutations for :app:preDebugBuild (Thread[#234,Execution worker,5,main]) started.
+[        ] :app:preDebugBuild (Thread[#234,Execution worker,5,main]) started.
+[        ] > Task :app:preDebugBuild UP-TO-DATE
+[        ] Skipping task ':app:preDebugBuild' as it has no actions.
+[        ] Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#234,Execution worker,5,main]) started.
+[        ] :app:mergeDebugNativeDebugMetadata (Thread[#234,Execution worker,5,main]) started.
+[        ] > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+[        ] Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+[        ] Resolve mutations for :app:compileFlutterBuildDebug (Thread[#234,Execution worker,5,main]) started.
+[        ] :app:compileFlutterBuildDebug (Thread[#234,Execution worker,5,main]) started.
+[+1997 ms] > Task :app:compileFlutterBuildDebug
+[        ] Caching disabled for task ':app:compileFlutterBuildDebug' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:compileFlutterBuildDebug' is not up-to-date because:
+[        ]   Task has failed previously.
+[        ] Starting process 'command 'D:\Projects\flutter\bin\flutter.bat''. Working directory: D:\Projects\FlutterApps\tina_jarvis Command: D:\Projects\flutter\bin\flutter.bat --verbose assemble --no-version-check --depfile D:\Projects\FlutterApps\tina_jarvis\build\app\intermediates\flutter\debug/flutter_build.d --output D:\Projects\FlutterApps\tina_jarvis\build\app\intermediates\flutter\debug -dTargetFile=lib\main.dart -dTargetPlatform=android -dBuildMode=debug -dTrackWidgetCreation=true -dFlavor= -dAndroidArchs=android-arm android-arm64 android-x86 android-x64 -dMinSdkVersion=21 debug_android_application
+[        ] Successfully started process 'command 'D:\Projects\flutter\bin\flutter.bat''
+[        ] [ +127 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [   +4 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [  +95 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[   +1 ms] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] [  +45 ms] Initializing file store
+[        ] [  +23 ms] Skipping target: gen_localizations
+[        ] [   +9 ms] gen_dart_plugin_registrant: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: D:\Projects\FlutterApps\tina_jarvis\.dart_tool\package_config_subset}
+[        ] [  +44 ms] Found plugin audio_session at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\audio_session-0.1.25\
+[        ] [  +29 ms] Found plugin audio_waveforms at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\audio_waveforms-1.3.0\
+[        ] [  +65 ms] Found plugin flutter_tts at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_tts-4.2.5\
+[        ] [  +13 ms] Found plugin flutter_voice_processor at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_voice_processor-1.1.2\
+[        ] [  +17 ms] Found plugin just_audio at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\just_audio-0.9.46\
+[        ] [   +3 ms] Found plugin just_audio_web at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\just_audio_web-0.4.16\
+[        ] [  +31 ms] Found plugin path_provider at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[        ] [   +2 ms] Found plugin path_provider_android at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.19\
+[        ] [   +2 ms] Found plugin path_provider_foundation at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.2\
+[        ] [   +2 ms] Found plugin path_provider_linux at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[        ] [   +4 ms] Found plugin path_provider_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[        ] [   +3 ms] Found plugin permission_handler at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-11.4.0\
+[        ] [   +3 ms] Found plugin permission_handler_android at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-12.1.0\
+[        ] [   +2 ms] Found plugin permission_handler_apple at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[        ] [   +2 ms] Found plugin permission_handler_html at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[        ] [   +5 ms] Found plugin permission_handler_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[        ] [   +5 ms] Found plugin porcupine_flutter at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\porcupine_flutter-3.0.6\
+[        ] [   +7 ms] Found plugin shared_preferences at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.3\
+[        ] [   +2 ms] Found plugin shared_preferences_android at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.13\
+[        ] [   +2 ms] Found plugin shared_preferences_foundation at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.4\
+[        ] [   +2 ms] Found plugin shared_preferences_linux at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[        ] [   +2 ms] Found plugin shared_preferences_web at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[        ] [   +1 ms] Found plugin shared_preferences_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[        ] [   +4 ms] Found plugin speech_to_text at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text-7.3.0\
+[        ] [   +3 ms] Found plugin speech_to_text_windows at C:\Users\ADMIN\AppData\Local\Pub\Cache\hosted\pub.dev\speech_to_text_windows-1.0.0+beta.8\
+[        ] [  +43 ms] gen_dart_plugin_registrant: Complete
+[        ] [   +2 ms] kernel_snapshot_program: Starting due to {}
+[        ] [  +12 ms] D:\Projects\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe D:\Projects\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root D:\Projects\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk/ --target=flutter --no-print-incremental-dependencies -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --no-link-platform --packages D:\Projects\FlutterApps\tina_jarvis\.dart_tool\package_config.json --output-dill D:\Projects\FlutterApps\tina_jarvis\.dart_tool\flutter_build\7bcc1dfa2125dca625fb3ffce7d1ce7a\program.dill --depfile D:\Projects\FlutterApps\tina_jarvis\.dart_tool\flutter_build\7bcc1dfa2125dca625fb3ffce7d1ce7a\kernel_snapshot_program.d --incremental --initialize-from-dill D:\Projects\FlutterApps\tina_jarvis\.dart_tool\flutter_build\7bcc1dfa2125dca625fb3ffce7d1ce7a\program.dill --source file:///D:/Projects/FlutterApps/tina_jarvis/.dart_tool/flutter_build/dart_plugin_registrant.dart --source package:flutter/src/dart_plugin_registrant.dart -Dflutter.dart_plugin_registrant=file:///D:/Projects/FlutterApps/tina_jarvis/.dart_tool/flutter_build/dart_plugin_registrant.dart --verbosity=error package:tina_jarvis/main.dart
+[        ] [ +310 ms] lib/features/hud/screens/home_screen.dart:4:8: Error: Error when reading 
+'lib/features/core/theme/tina_theme.dart': The system cannot find the path specified.
+[        ] [   +1 ms] import '../../core/theme/tina_theme.dart';
+[        ] [        ]        ^
+[+1385 ms] [+1702 ms] lib/features/hud/screens/home_screen.dart:95:53: Error: Couldn't find constructor 
+'SettingsScreen'.
+[        ] [        ]       MaterialPageRoute(builder: (context) => const SettingsScreen()),
+[        ] [        ]                                                     ^^^^^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:103:26: Error: Undefined name 'TinaColors'.
+[        ] [        ]         backgroundColor: TinaColors.surface,
+[        ] [        ]                          ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:213:46: Error: Undefined name 'TinaColors'.
+[        ] [        ]                                       color: TinaColors.textPrimary,
+[        ] [        ]                                              ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:118:24: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]       backgroundColor: TinaColors.background,
+[        ] [        ]                        ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:126:17: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                 TinaColors.background,
+[        ] [        ]                 ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:127:17: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                 TinaColors.backgroundDark,
+[        ] [        ]                 ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:128:17: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                 TinaColors.background.withOpacity(0.95),
+[        ] [        ]                 ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:202:44: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                                     color: TinaColors.surface.withOpacity(0.5),
+[        ] [        ]                                            ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:204:46: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                                       color: TinaColors.primary.withOpacity(0.3),
+[        ] [        ]                                              ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:252:26: Error: Undefined name 'TinaColors'.
+[        ] [        ]                   color: TinaColors.textPrimary,
+[        ] [        ]                          ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:268:26: Error: Undefined name 'TinaColors'.
+[        ] [        ]                   color: TinaColors.online,
+[        ] [        ]                          ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:271:30: Error: Undefined name 'TinaColors'.
+[        ] [        ]                       color: TinaColors.online,
+[        ] [        ]                              ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:282:26: Error: Undefined name 'TinaColors'.
+[        ] [        ]                   color: TinaColors.textSecondary,
+[        ] [        ]                          ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:333:23: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                     ? TinaColors.listening 
+[        ] [        ]                       ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:334:23: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                     : TinaColors.primary,
+[        ] [        ]                       ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:338:27: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                         ? TinaColors.listening 
+[        ] [        ]                           ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:339:27: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                         : TinaColors.primary
+[        ] [        ]                           ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:349:26: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                   color: TinaColors.background,
+[        ] [        ]                          ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:361:21: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                   ? TinaColors.listening 
+[        ] [        ]                     ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:362:21: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                   : TinaColors.textSecondary,
+[        ] [        ]                     ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:421:26: Error: Undefined name 'TinaColors'.
+[        ] [        ]                   color: TinaColors.textSecondary,
+[        ] [        ]                          ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:413:24: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                 color: TinaColors.textSecondary,
+[        ] [        ]                        ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:457:26: Error: Undefined name 'TinaColors'.
+[        ] [        ]                   color: TinaColors.textPrimary,
+[        ] [        ]                          ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:471:34: Error: Undefined name 'TinaColors'.
+[        ] [        ]                           color: TinaColors.textSecondary,
+[        ] [        ]                                  ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:434:24: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]       backgroundColor: TinaColors.surface.withOpacity(0.95),
+[        ] [        ]                        ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:448:26: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]                   color: TinaColors.textMuted,
+[        ] [        ]                          ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:488:16: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]         return TinaColors.idle;
+[        ] [        ]                ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:490:16: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]         return TinaColors.listening;
+[        ] [        ]                ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:492:16: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]         return TinaColors.thinking;
+[        ] [        ]                ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:494:16: Error: The getter 'TinaColors' isn't defined 
+for the class '_HomeScreenState'.
+[        ] [        ]  - '_HomeScreenState' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]         return TinaColors.speaking;
+[        ] [        ]                ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:512:17: Error: The getter 'TinaColors' isn't defined 
+for the class '_HUDGridPainter'.
+[        ] [        ]  - '_HUDGridPainter' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]       ..color = TinaColors.primary.withOpacity(glowOpacity)
+[        ] [        ]                 ^^^^^^^^^^
+[        ] [        ] lib/features/hud/screens/home_screen.dart:534:17: Error: The getter 'TinaColors' isn't defined 
+for the class '_HUDGridPainter'.
+[        ] [        ]  - '_HUDGridPainter' is from 'package:tina_jarvis/features/hud/screens/home_screen.dart' 
+('lib/features/hud/screens/home_screen.dart').
+[        ] [        ] Try correcting the name to the name of an existing getter, or defining a getter or field named 
+'TinaColors'.
+[        ] [        ]       ..color = TinaColors.primary.withOpacity(glowOpacity * 2)
+[        ] [        ]                 ^^^^^^^^^^
+[+3883 ms] [+3895 ms] Persisting file store
+[        ] [   +3 ms] Done persisting file store
+[        ] [   +4 ms] Target kernel_snapshot_program failed: Exception
+[        ]            #0      KernelSnapshotProgram.build 
+(package:flutter_tools/src/build_system/targets/common.dart:274:7)
+[        ]            <asynchronous suspension>
+[        ]            #1      _BuildInstance._invokeInternal 
+(package:flutter_tools/src/build_system/build_system.dart:891:9)
+[        ]            <asynchronous suspension>
+[        ]            #2      Future.wait.<anonymous closure> (dart:async/future.dart:528:21)
+[        ]            <asynchronous suspension>
+[        ]            #3      _BuildInstance.invokeTarget 
+(package:flutter_tools/src/build_system/build_system.dart:829:32)
+[        ]            <asynchronous suspension>
+[        ]            #4      Future.wait.<anonymous closure> (dart:async/future.dart:528:21)
+[        ]            <asynchronous suspension>
+[        ]            #5      _BuildInstance.invokeTarget 
+(package:flutter_tools/src/build_system/build_system.dart:829:32)
+[        ]            <asynchronous suspension>
+[        ]            #6      Future.wait.<anonymous closure> (dart:async/future.dart:528:21)
+[        ]            <asynchronous suspension>
+[        ]            #7      _BuildInstance.invokeTarget 
+(package:flutter_tools/src/build_system/build_system.dart:829:32)
+[        ]            <asynchronous suspension>
+[        ]            #8      Future.wait.<anonymous closure> (dart:async/future.dart:528:21)
+[        ]            <asynchronous suspension>
+[        ]            #9      _BuildInstance.invokeTarget 
+(package:flutter_tools/src/build_system/build_system.dart:829:32)
+[        ]            <asynchronous suspension>
+[        ]            #10     FlutterBuildSystem.build 
+(package:flutter_tools/src/build_system/build_system.dart:651:16)
+[        ]            <asynchronous suspension>
+[        ]            #11     AssembleCommand.runCommand (package:flutter_tools/src/commands/assemble.dart:329:32)
+[        ]            <asynchronous suspension>
+[        ]            #12     FlutterCommand.run.<anonymous closure> 
+(package:flutter_tools/src/runner/flutter_command.dart:1450:27)
+[        ]            <asynchronous suspension>
+[        ]            #13     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+[        ]            <asynchronous suspension>
+[        ]            #14     CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+[        ]            <asynchronous suspension>
+[        ]            #15     FlutterCommandRunner.runCommand.<anonymous closure> 
+(package:flutter_tools/src/runner/flutter_command_runner.dart:421:9)
+[        ]            <asynchronous suspension>
+[        ]            #16     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+[        ]            <asynchronous suspension>
+[        ]            #17     FlutterCommandRunner.runCommand 
+(package:flutter_tools/src/runner/flutter_command_runner.dart:364:5)
+[        ]            <asynchronous suspension>
+[        ]            #18     run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:131:9)
+[        ]            <asynchronous suspension>
+[        ]            #19     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+[        ]            <asynchronous suspension>
+[        ]            #20     main (package:flutter_tools/executable.dart:94:3)
+[        ]            <asynchronous suspension>
+[        ] [  +17 ms] 
+[        ]            #0      throwToolExit (package:flutter_tools/src/base/common.dart:10:3)
+[        ]            #1      AssembleCommand.runCommand (package:flutter_tools/src/commands/assemble.dart:346:7)
+[        ]            <asynchronous suspension>
+[        ]            #2      FlutterCommand.run.<anonymous closure> 
+(package:flutter_tools/src/runner/flutter_command.dart:1450:27)
+[        ]            <asynchronous suspension>
+[        ]            #3      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+[        ]            <asynchronous suspension>
+[        ]            #4      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+[        ]            <asynchronous suspension>
+[        ]            #5      FlutterCommandRunner.runCommand.<anonymous closure> 
+(package:flutter_tools/src/runner/flutter_command_runner.dart:421:9)
+[        ]            <asynchronous suspension>
+[        ]            #6      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+[        ]            <asynchronous suspension>
+[        ]            #7      FlutterCommandRunner.runCommand 
+(package:flutter_tools/src/runner/flutter_command_runner.dart:364:5)
+[        ]            <asynchronous suspension>
+[        ]            #8      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:131:9)
+[        ]            <asynchronous suspension>
+[        ]            #9      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+[        ]            <asynchronous suspension>
+[        ]            #10     main (package:flutter_tools/executable.dart:94:3)
+[        ]            <asynchronous suspension>
+[        ] [   +7 ms] "flutter assemble" took 6,472ms.
+[  +86 ms] [  +62 ms] ensureAnalyticsSent: 60ms
+[        ] [        ] Running 1 shutdown hook
+[        ] [        ] Shutdown hooks complete
+[        ] [  +44 ms] exiting with code 1
+[  +94 ms] > Task :app:compileFlutterBuildDebug FAILED
+[        ] FAILURE: Build failed with an exception.
+[        ] * What went wrong:
+[        ] Execution failed for task ':app:compileFlutterBuildDebug'.
+[        ] > Process 'command 'D:\Projects\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+[        ] * Try:
+[        ] > Run with --debug option to get more log output.
+[        ] > Run with --scan to get full insights.
+[        ] > Get more help at https://help.gradle.org.
+[        ] * Exception is:
+[        ] org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:compileFlutterBuildDebug'.
+[        ] 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteAction
+sTaskExecuter.java:149)
+[        ] 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:282)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:147)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:135)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+[        ] 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionMod
+eExecuter.java:51)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+[        ] 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultB
+uildOperationRunner.java:204)
+[   +1 ms] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultB
+uildOperationRunner.java:199)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+[        ] 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskEx
+ecutionGraph.java:331)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskEx
+ecutionGraph.java:318)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execu
+te$0(DefaultTaskExecutionGraph.java:314)
+[        ] 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(Defa
+ultTaskExecutionGraph.java:314)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(Defa
+ultTaskExecutionGraph.java:303)
+[        ] 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
+[        ] 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+[        ] 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+[        ] 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+[        ] 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+[        ] 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+[        ] 	at java.base/java.lang.Thread.run(Unknown Source)
+[        ] Caused by: org.gradle.process.internal.ExecException: Process 'command 
+'D:\Projects\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+[        ] 	at 
+org.gradle.process.internal.DefaultExecHandle$ExecResultImpl.assertNormalExitValue(DefaultExecHandle.java:431)
+[        ] 	at org.gradle.process.internal.DefaultExecAction.execute(DefaultExecAction.java:38)
+[        ] 	at org.gradle.process.internal.DefaultExecActionFactory.exec(DefaultExecActionFactory.java:202)
+[        ] 	at org.gradle.api.internal.project.DefaultProject.exec(DefaultProject.java:1232)
+[        ] 	at org.gradle.api.internal.project.DefaultProject.exec(DefaultProject.java:1227)
+[        ] 	at org.gradle.api.Project$exec$8.call(Unknown Source)
+[        ] 	at BaseFlutterTask.buildBundle(flutter.groovy:1685)
+[        ] 	at BaseFlutterTask$buildBundle.callCurrent(Unknown Source)
+[        ] 	at FlutterTask.build(flutter.groovy:1823)
+[        ] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+[        ] 	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+[        ] 	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+[        ] 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+[        ] 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+[        ] 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:248)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:68)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:233)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:216)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:199)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:166)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultB
+uildOperationRunner.java:204)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultB
+uildOperationRunner.java:199)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+[        ] 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+[        ] 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+[        ] 	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:41)
+[        ] 	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:74)
+[        ] 	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+[        ] 	at org.gradle.internal.execution.steps.CreateOutputsStep.execute(CreateOutputsStep.java:50)
+[        ] 	at org.gradle.internal.execution.steps.CreateOutputsStep.execute(CreateOutputsStep.java:28)
+[        ] 	at org.gradle.internal.execution.steps.CaptureStateAfterExecutionStep.executeDelegateBroadcastingChanges(Ca
+ptureStateAfterExecutionStep.java:100)
+[        ] 	at 
+org.gradle.internal.execution.steps.CaptureStateAfterExecutionStep.execute(CaptureStateAfterExecutionStep.java:72)
+[        ] 	at 
+org.gradle.internal.execution.steps.CaptureStateAfterExecutionStep.execute(CaptureStateAfterExecutionStep.java:50)
+[        ] 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+[        ] 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+[        ] 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:179)
+[        ] 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:70)
+[        ] 	at org.gradle.internal.Either$Right.fold(Either.java:175)
+[        ] 	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:59)
+[        ] 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:68)
+[        ] 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:46)
+[        ] 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:36)
+[        ] 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:25)
+[        ] 	at org.gradle.internal.execution.steps.RecordOutputsStep.execute(RecordOutputsStep.java:36)
+[        ] 	at org.gradle.internal.execution.steps.RecordOutputsStep.execute(RecordOutputsStep.java:22)
+[        ] 	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:91)
+[        ] 	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:55)
+[        ] 	at java.base/java.util.Optional.orElseGet(Unknown Source)
+[        ] 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:55)
+[        ] 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:37)
+[        ] 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+[        ] 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+[        ] 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingIn
+putsFinishedStep.java:37)
+[        ] 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingIn
+putsFinishedStep.java:27)
+[        ] 	at org.gradle.internal.execution.steps.ResolveCachingStateStep.execute(ResolveCachingStateStep.java:77)
+[        ] 	at org.gradle.internal.execution.steps.ResolveCachingStateStep.execute(ResolveCachingStateStep.java:38)
+[        ] 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:94)
+[        ] 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:49)
+[        ] 	at 
+org.gradle.internal.execution.steps.CaptureStateBeforeExecutionStep.execute(CaptureStateBeforeExecutionStep.java:71)
+[        ] 	at 
+org.gradle.internal.execution.steps.CaptureStateBeforeExecutionStep.execute(CaptureStateBeforeExecutionStep.java:45)
+[        ] 	at 
+org.gradle.internal.execution.steps.SkipEmptyWorkStep.executeWithNonEmptySources(SkipEmptyWorkStep.java:177)
+[        ] 	at org.gradle.internal.execution.steps.SkipEmptyWorkStep.execute(SkipEmptyWorkStep.java:81)
+[        ] 	at org.gradle.internal.execution.steps.SkipEmptyWorkStep.execute(SkipEmptyWorkStep.java:53)
+[        ] 	at org.gradle.internal.execution.steps.RemoveUntrackedExecutionStateStep.execute(RemoveUntrackedExecutionSt
+ateStep.java:32)
+[        ] 	at org.gradle.internal.execution.steps.RemoveUntrackedExecutionStateStep.execute(RemoveUntrackedExecutionSt
+ateStep.java:21)
+[        ] 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInp
+utsStartedStep.java:38)
+[        ] 	at 
+org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+[        ] 	at 
+org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+[        ] 	at org.gradle.internal.execution.steps.CleanupStaleOutputsStep.execute(CleanupStaleOutputsStep.java:75)
+[        ] 	at org.gradle.internal.execution.steps.CleanupStaleOutputsStep.execute(CleanupStaleOutputsStep.java:41)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuil
+dOperationFiringStep.java:66)
+[        ] 	at java.base/java.util.Optional.orElseGet(Unknown Source)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperatio
+nFiringStep.java:66)
+[        ] 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperatio
+nFiringStep.java:38)
+[        ] 	at org.gradle.internal.execution.steps.AssignWorkspaceStep.lambda$execute$0(AssignWorkspaceStep.java:32)
+[        ] 	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:293)
+[        ] 	at org.gradle.internal.execution.steps.AssignWorkspaceStep.execute(AssignWorkspaceStep.java:30)
+[        ] 	at org.gradle.internal.execution.steps.AssignWorkspaceStep.execute(AssignWorkspaceStep.java:21)
+[        ] 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:37)
+[        ] 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:27)
+[        ] 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:47)
+[        ] 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:34)
+[        ] 	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:146)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:135)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+[        ] 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionMod
+eExecuter.java:51)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+[        ] 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+[        ] 	at 
+org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultB
+uildOperationRunner.java:204)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultB
+uildOperationRunner.java:199)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+[        ] 	at 
+org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+[        ] 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+[        ] 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+[        ] 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskEx
+ecutionGraph.java:331)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskEx
+ecutionGraph.java:318)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execu
+te$0(DefaultTaskExecutionGraph.java:314)
+[        ] 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(Defa
+ultTaskExecutionGraph.java:314)
+[        ] 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(Defa
+ultTaskExecutionGraph.java:303)
+[        ] 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
+[        ] 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+[        ] 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+[        ] 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+[        ] 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+[        ] 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+[        ] 	at java.base/java.lang.Thread.run(Unknown Source)
+[        ] BUILD FAILED in 9s
+[        ] 5 actionable tasks: 1 executed, 4 up-to-date
+[        ] Watched directory hierarchies: [D:\Projects\flutter\packages\flutter_tools\gradle]
+[ +517 ms] Running Gradle task 'assembleDebug'... (completed in 10.7s)
+[  +15 ms] "flutter apk" took 11,439ms.
+[  +19 ms] Gradle task assembleDebug failed with exit code 1
+[        ] 
+           #0      throwToolExit (package:flutter_tools/src/base/common.dart:10:3)
+           #1      AndroidGradleBuilder.buildGradleApp (package:flutter_tools/src/android/gradle.dart:514:9)
+           <asynchronous suspension>
+           #2      AndroidGradleBuilder.buildApk (package:flutter_tools/src/android/gradle.dart:233:5)
+           <asynchronous suspension>
+           #3      BuildApkCommand.runCommand (package:flutter_tools/src/commands/build_apk.dart:146:5)
+           <asynchronous suspension>
+           #4      FlutterCommand.run.<anonymous closure> 
+(package:flutter_tools/src/runner/flutter_command.dart:1450:27)
+           <asynchronous suspension>
+           #5      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+           <asynchronous suspension>
+           #6      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+           <asynchronous suspension>
+           #7      FlutterCommandRunner.runCommand.<anonymous closure> 
+(package:flutter_tools/src/runner/flutter_command_runner.dart:421:9)
+           <asynchronous suspension>
+           #8      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+           <asynchronous suspension>
+           #9      FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:364:5)
+           <asynchronous suspension>
+           #10     run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:131:9)
+           <asynchronous suspension>
+           #11     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:153:19)
+           <asynchronous suspension>
+           #12     main (package:flutter_tools/executable.dart:94:3)
+           <asynchronous suspension>
+
+
+[  +54 ms] ensureAnalyticsSent: 51ms
+[        ] Running 1 shutdown hook
+[        ] Shutdown hooks complete
+[  +67 ms] exiting with code 1
